@@ -1,0 +1,2000 @@
+Games finished: 0/1000
+Games won by A 1         Games won by B 0
+Games finished: 1/1000
+Games won by A 2         Games won by B 0
+Games finished: 2/1000
+Games won by A 3         Games won by B 0
+Games finished: 3/1000
+Games won by A 3         Games won by B 1
+Games finished: 4/1000
+Games won by A 4         Games won by B 1
+Games finished: 5/1000
+Games won by A 5         Games won by B 1
+Games finished: 6/1000
+Games won by A 5         Games won by B 2
+Games finished: 7/1000
+Games won by A 5         Games won by B 3
+Games finished: 8/1000
+Games won by A 5         Games won by B 4
+Games finished: 9/1000
+Games won by A 5         Games won by B 5
+Games finished: 10/1000
+Games won by A 5         Games won by B 6
+Games finished: 11/1000
+Games won by A 5         Games won by B 7
+Games finished: 12/1000
+Games won by A 6         Games won by B 7
+Games finished: 13/1000
+Games won by A 6         Games won by B 8
+Games finished: 14/1000
+Games won by A 7         Games won by B 8
+Games finished: 15/1000
+Games won by A 7         Games won by B 9
+Games finished: 16/1000
+Games won by A 8         Games won by B 9
+Games finished: 17/1000
+Games won by A 8         Games won by B 10
+Games finished: 18/1000
+Games won by A 9         Games won by B 10
+Games finished: 19/1000
+Games won by A 9         Games won by B 11
+Games finished: 20/1000
+Games won by A 10         Games won by B 11
+Games finished: 21/1000
+Games won by A 11         Games won by B 11
+Games finished: 22/1000
+Games won by A 12         Games won by B 11
+Games finished: 23/1000
+Games won by A 13         Games won by B 11
+Games finished: 24/1000
+Games won by A 13         Games won by B 12
+Games finished: 25/1000
+Games won by A 14         Games won by B 12
+Games finished: 26/1000
+Games won by A 15         Games won by B 12
+Games finished: 27/1000
+Games won by A 15         Games won by B 13
+Games finished: 28/1000
+Games won by A 15         Games won by B 14
+Games finished: 29/1000
+Games won by A 16         Games won by B 14
+Games finished: 30/1000
+Games won by A 16         Games won by B 15
+Games finished: 31/1000
+Games won by A 16         Games won by B 16
+Games finished: 32/1000
+Games won by A 16         Games won by B 17
+Games finished: 33/1000
+Games won by A 16         Games won by B 18
+Games finished: 34/1000
+Games won by A 17         Games won by B 18
+Games finished: 35/1000
+Games won by A 17         Games won by B 19
+Games finished: 36/1000
+Games won by A 18         Games won by B 19
+Games finished: 37/1000
+Games won by A 19         Games won by B 19
+Games finished: 38/1000
+Games won by A 20         Games won by B 19
+Games finished: 39/1000
+Games won by A 20         Games won by B 20
+Games finished: 40/1000
+Games won by A 21         Games won by B 20
+Games finished: 41/1000
+Games won by A 21         Games won by B 21
+Games finished: 42/1000
+Games won by A 22         Games won by B 21
+Games finished: 43/1000
+Games won by A 23         Games won by B 21
+Games finished: 44/1000
+Games won by A 24         Games won by B 21
+Games finished: 45/1000
+Games won by A 25         Games won by B 21
+Games finished: 46/1000
+Games won by A 25         Games won by B 22
+Games finished: 47/1000
+Games won by A 25         Games won by B 23
+Games finished: 48/1000
+Games won by A 26         Games won by B 23
+Games finished: 49/1000
+Games won by A 26         Games won by B 24
+Games finished: 50/1000
+Games won by A 27         Games won by B 24
+Games finished: 51/1000
+Games won by A 28         Games won by B 24
+Games finished: 52/1000
+Games won by A 28         Games won by B 25
+Games finished: 53/1000
+Games won by A 28         Games won by B 26
+Games finished: 54/1000
+Games won by A 28         Games won by B 27
+Games finished: 55/1000
+Games won by A 29         Games won by B 27
+Games finished: 56/1000
+Games won by A 29         Games won by B 28
+Games finished: 57/1000
+Games won by A 30         Games won by B 28
+Games finished: 58/1000
+Games won by A 30         Games won by B 29
+Games finished: 59/1000
+Games won by A 30         Games won by B 30
+Games finished: 60/1000
+Games won by A 30         Games won by B 31
+Games finished: 61/1000
+Games won by A 30         Games won by B 32
+Games finished: 62/1000
+Games won by A 30         Games won by B 33
+Games finished: 63/1000
+Games won by A 31         Games won by B 33
+Games finished: 64/1000
+Games won by A 31         Games won by B 34
+Games finished: 65/1000
+Games won by A 31         Games won by B 35
+Games finished: 66/1000
+Games won by A 32         Games won by B 35
+Games finished: 67/1000
+Games won by A 33         Games won by B 35
+Games finished: 68/1000
+Games won by A 34         Games won by B 35
+Games finished: 69/1000
+Games won by A 35         Games won by B 35
+Games finished: 70/1000
+Games won by A 36         Games won by B 35
+Games finished: 71/1000
+Games won by A 37         Games won by B 35
+Games finished: 72/1000
+Games won by A 37         Games won by B 36
+Games finished: 73/1000
+Games won by A 37         Games won by B 37
+Games finished: 74/1000
+Games won by A 38         Games won by B 37
+Games finished: 75/1000
+Games won by A 39         Games won by B 37
+Games finished: 76/1000
+Games won by A 39         Games won by B 38
+Games finished: 77/1000
+Games won by A 39         Games won by B 39
+Games finished: 78/1000
+Games won by A 39         Games won by B 40
+Games finished: 79/1000
+Games won by A 40         Games won by B 40
+Games finished: 80/1000
+Games won by A 41         Games won by B 40
+Games finished: 81/1000
+Games won by A 42         Games won by B 40
+Games finished: 82/1000
+Games won by A 43         Games won by B 40
+Games finished: 83/1000
+Games won by A 43         Games won by B 41
+Games finished: 84/1000
+Games won by A 43         Games won by B 42
+Games finished: 85/1000
+Games won by A 44         Games won by B 42
+Games finished: 86/1000
+Games won by A 45         Games won by B 42
+Games finished: 87/1000
+Games won by A 46         Games won by B 42
+Games finished: 88/1000
+Games won by A 47         Games won by B 42
+Games finished: 89/1000
+Games won by A 47         Games won by B 43
+Games finished: 90/1000
+Games won by A 48         Games won by B 43
+Games finished: 91/1000
+Games won by A 48         Games won by B 44
+Games finished: 92/1000
+Games won by A 49         Games won by B 44
+Games finished: 93/1000
+Games won by A 50         Games won by B 44
+Games finished: 94/1000
+Games won by A 50         Games won by B 45
+Games finished: 95/1000
+Games won by A 51         Games won by B 45
+Games finished: 96/1000
+Games won by A 51         Games won by B 46
+Games finished: 97/1000
+Games won by A 52         Games won by B 46
+Games finished: 98/1000
+Games won by A 52         Games won by B 47
+Games finished: 99/1000
+Games won by A 52         Games won by B 48
+Games finished: 100/1000
+Games won by A 53         Games won by B 48
+Games finished: 101/1000
+Games won by A 54         Games won by B 48
+Games finished: 102/1000
+Games won by A 54         Games won by B 49
+Games finished: 103/1000
+Games won by A 55         Games won by B 49
+Games finished: 104/1000
+Games won by A 55         Games won by B 50
+Games finished: 105/1000
+Games won by A 55         Games won by B 51
+Games finished: 106/1000
+Games won by A 55         Games won by B 52
+Games finished: 107/1000
+Games won by A 56         Games won by B 52
+Games finished: 108/1000
+Games won by A 57         Games won by B 52
+Games finished: 109/1000
+Games won by A 57         Games won by B 53
+Games finished: 110/1000
+Games won by A 58         Games won by B 53
+Games finished: 111/1000
+Games won by A 58         Games won by B 54
+Games finished: 112/1000
+Games won by A 59         Games won by B 54
+Games finished: 113/1000
+Games won by A 59         Games won by B 55
+Games finished: 114/1000
+Games won by A 59         Games won by B 56
+Games finished: 115/1000
+Games won by A 59         Games won by B 57
+Games finished: 116/1000
+Games won by A 59         Games won by B 58
+Games finished: 117/1000
+Games won by A 60         Games won by B 58
+Games finished: 118/1000
+Games won by A 60         Games won by B 59
+Games finished: 119/1000
+Games won by A 60         Games won by B 60
+Games finished: 120/1000
+Games won by A 60         Games won by B 61
+Games finished: 121/1000
+Games won by A 60         Games won by B 62
+Games finished: 122/1000
+Games won by A 60         Games won by B 63
+Games finished: 123/1000
+Games won by A 61         Games won by B 63
+Games finished: 124/1000
+Games won by A 62         Games won by B 63
+Games finished: 125/1000
+Games won by A 62         Games won by B 64
+Games finished: 126/1000
+Games won by A 63         Games won by B 64
+Games finished: 127/1000
+Games won by A 63         Games won by B 65
+Games finished: 128/1000
+Games won by A 63         Games won by B 66
+Games finished: 129/1000
+Games won by A 64         Games won by B 66
+Games finished: 130/1000
+Games won by A 65         Games won by B 66
+Games finished: 131/1000
+Games won by A 66         Games won by B 66
+Games finished: 132/1000
+Games won by A 66         Games won by B 67
+Games finished: 133/1000
+Games won by A 66         Games won by B 68
+Games finished: 134/1000
+Games won by A 67         Games won by B 68
+Games finished: 135/1000
+Games won by A 68         Games won by B 68
+Games finished: 136/1000
+Games won by A 69         Games won by B 68
+Games finished: 137/1000
+Games won by A 70         Games won by B 68
+Games finished: 138/1000
+Games won by A 71         Games won by B 68
+Games finished: 139/1000
+Games won by A 72         Games won by B 68
+Games finished: 140/1000
+Games won by A 73         Games won by B 68
+Games finished: 141/1000
+Games won by A 74         Games won by B 68
+Games finished: 142/1000
+Games won by A 75         Games won by B 68
+Games finished: 143/1000
+Games won by A 75         Games won by B 69
+Games finished: 144/1000
+Games won by A 76         Games won by B 69
+Games finished: 145/1000
+Games won by A 76         Games won by B 70
+Games finished: 146/1000
+Games won by A 76         Games won by B 71
+Games finished: 147/1000
+Games won by A 76         Games won by B 72
+Games finished: 148/1000
+Games won by A 76         Games won by B 73
+Games finished: 149/1000
+Games won by A 76         Games won by B 74
+Games finished: 150/1000
+Games won by A 77         Games won by B 74
+Games finished: 151/1000
+Games won by A 77         Games won by B 75
+Games finished: 152/1000
+Games won by A 78         Games won by B 75
+Games finished: 153/1000
+Games won by A 79         Games won by B 75
+Games finished: 154/1000
+Games won by A 80         Games won by B 75
+Games finished: 155/1000
+Games won by A 81         Games won by B 75
+Games finished: 156/1000
+Games won by A 81         Games won by B 76
+Games finished: 157/1000
+Games won by A 82         Games won by B 76
+Games finished: 158/1000
+Games won by A 82         Games won by B 77
+Games finished: 159/1000
+Games won by A 83         Games won by B 77
+Games finished: 160/1000
+Games won by A 84         Games won by B 77
+Games finished: 161/1000
+Games won by A 84         Games won by B 78
+Games finished: 162/1000
+Games won by A 85         Games won by B 78
+Games finished: 163/1000
+Games won by A 86         Games won by B 78
+Games finished: 164/1000
+Games won by A 86         Games won by B 79
+Games finished: 165/1000
+Games won by A 86         Games won by B 80
+Games finished: 166/1000
+Games won by A 86         Games won by B 81
+Games finished: 167/1000
+Games won by A 87         Games won by B 81
+Games finished: 168/1000
+Games won by A 87         Games won by B 82
+Games finished: 169/1000
+Games won by A 88         Games won by B 82
+Games finished: 170/1000
+Games won by A 88         Games won by B 83
+Games finished: 171/1000
+Games won by A 89         Games won by B 83
+Games finished: 172/1000
+Games won by A 90         Games won by B 83
+Games finished: 173/1000
+Games won by A 91         Games won by B 83
+Games finished: 174/1000
+Games won by A 91         Games won by B 84
+Games finished: 175/1000
+Games won by A 91         Games won by B 85
+Games finished: 176/1000
+Games won by A 91         Games won by B 86
+Games finished: 177/1000
+Games won by A 91         Games won by B 87
+Games finished: 178/1000
+Games won by A 91         Games won by B 88
+Games finished: 179/1000
+Games won by A 92         Games won by B 88
+Games finished: 180/1000
+Games won by A 93         Games won by B 88
+Games finished: 181/1000
+Games won by A 93         Games won by B 89
+Games finished: 182/1000
+Games won by A 94         Games won by B 89
+Games finished: 183/1000
+Games won by A 94         Games won by B 90
+Games finished: 184/1000
+Games won by A 95         Games won by B 90
+Games finished: 185/1000
+Games won by A 96         Games won by B 90
+Games finished: 186/1000
+Games won by A 96         Games won by B 91
+Games finished: 187/1000
+Games won by A 96         Games won by B 92
+Games finished: 188/1000
+Games won by A 96         Games won by B 93
+Games finished: 189/1000
+Games won by A 96         Games won by B 94
+Games finished: 190/1000
+Games won by A 97         Games won by B 94
+Games finished: 191/1000
+Games won by A 98         Games won by B 94
+Games finished: 192/1000
+Games won by A 98         Games won by B 95
+Games finished: 193/1000
+Games won by A 99         Games won by B 95
+Games finished: 194/1000
+Games won by A 100         Games won by B 95
+Games finished: 195/1000
+Games won by A 100         Games won by B 96
+Games finished: 196/1000
+Games won by A 100         Games won by B 97
+Games finished: 197/1000
+Games won by A 101         Games won by B 97
+Games finished: 198/1000
+Games won by A 101         Games won by B 98
+Games finished: 199/1000
+Games won by A 102         Games won by B 98
+Games finished: 200/1000
+Games won by A 103         Games won by B 98
+Games finished: 201/1000
+Games won by A 103         Games won by B 99
+Games finished: 202/1000
+Games won by A 104         Games won by B 99
+Games finished: 203/1000
+Games won by A 105         Games won by B 99
+Games finished: 204/1000
+Games won by A 105         Games won by B 100
+Games finished: 205/1000
+Games won by A 106         Games won by B 100
+Games finished: 206/1000
+Games won by A 106         Games won by B 101
+Games finished: 207/1000
+Games won by A 106         Games won by B 102
+Games finished: 208/1000
+Games won by A 106         Games won by B 103
+Games finished: 209/1000
+Games won by A 107         Games won by B 103
+Games finished: 210/1000
+Games won by A 107         Games won by B 104
+Games finished: 211/1000
+Games won by A 107         Games won by B 105
+Games finished: 212/1000
+Games won by A 108         Games won by B 105
+Games finished: 213/1000
+Games won by A 108         Games won by B 106
+Games finished: 214/1000
+Games won by A 109         Games won by B 106
+Games finished: 215/1000
+Games won by A 110         Games won by B 106
+Games finished: 216/1000
+Games won by A 111         Games won by B 106
+Games finished: 217/1000
+Games won by A 111         Games won by B 107
+Games finished: 218/1000
+Games won by A 111         Games won by B 108
+Games finished: 219/1000
+Games won by A 112         Games won by B 108
+Games finished: 220/1000
+Games won by A 112         Games won by B 109
+Games finished: 221/1000
+Games won by A 112         Games won by B 110
+Games finished: 222/1000
+Games won by A 112         Games won by B 111
+Games finished: 223/1000
+Games won by A 113         Games won by B 111
+Games finished: 224/1000
+Games won by A 114         Games won by B 111
+Games finished: 225/1000
+Games won by A 114         Games won by B 112
+Games finished: 226/1000
+Games won by A 115         Games won by B 112
+Games finished: 227/1000
+Games won by A 116         Games won by B 112
+Games finished: 228/1000
+Games won by A 117         Games won by B 112
+Games finished: 229/1000
+Games won by A 117         Games won by B 113
+Games finished: 230/1000
+Games won by A 117         Games won by B 114
+Games finished: 231/1000
+Games won by A 118         Games won by B 114
+Games finished: 232/1000
+Games won by A 118         Games won by B 115
+Games finished: 233/1000
+Games won by A 119         Games won by B 115
+Games finished: 234/1000
+Games won by A 119         Games won by B 116
+Games finished: 235/1000
+Games won by A 119         Games won by B 117
+Games finished: 236/1000
+Games won by A 119         Games won by B 118
+Games finished: 237/1000
+Games won by A 120         Games won by B 118
+Games finished: 238/1000
+Games won by A 120         Games won by B 119
+Games finished: 239/1000
+Games won by A 120         Games won by B 120
+Games finished: 240/1000
+Games won by A 121         Games won by B 120
+Games finished: 241/1000
+Games won by A 121         Games won by B 121
+Games finished: 242/1000
+Games won by A 121         Games won by B 122
+Games finished: 243/1000
+Games won by A 121         Games won by B 123
+Games finished: 244/1000
+Games won by A 121         Games won by B 124
+Games finished: 245/1000
+Games won by A 121         Games won by B 125
+Games finished: 246/1000
+Games won by A 121         Games won by B 126
+Games finished: 247/1000
+Games won by A 121         Games won by B 127
+Games finished: 248/1000
+Games won by A 121         Games won by B 128
+Games finished: 249/1000
+Games won by A 121         Games won by B 129
+Games finished: 250/1000
+Games won by A 121         Games won by B 130
+Games finished: 251/1000
+Games won by A 121         Games won by B 131
+Games finished: 252/1000
+Games won by A 121         Games won by B 132
+Games finished: 253/1000
+Games won by A 122         Games won by B 132
+Games finished: 254/1000
+Games won by A 122         Games won by B 133
+Games finished: 255/1000
+Games won by A 122         Games won by B 134
+Games finished: 256/1000
+Games won by A 122         Games won by B 135
+Games finished: 257/1000
+Games won by A 122         Games won by B 136
+Games finished: 258/1000
+Games won by A 123         Games won by B 136
+Games finished: 259/1000
+Games won by A 124         Games won by B 136
+Games finished: 260/1000
+Games won by A 125         Games won by B 136
+Games finished: 261/1000
+Games won by A 125         Games won by B 137
+Games finished: 262/1000
+Games won by A 125         Games won by B 138
+Games finished: 263/1000
+Games won by A 126         Games won by B 138
+Games finished: 264/1000
+Games won by A 127         Games won by B 138
+Games finished: 265/1000
+Games won by A 128         Games won by B 138
+Games finished: 266/1000
+Games won by A 129         Games won by B 138
+Games finished: 267/1000
+Games won by A 129         Games won by B 139
+Games finished: 268/1000
+Games won by A 129         Games won by B 140
+Games finished: 269/1000
+Games won by A 129         Games won by B 141
+Games finished: 270/1000
+Games won by A 130         Games won by B 141
+Games finished: 271/1000
+Games won by A 130         Games won by B 142
+Games finished: 272/1000
+Games won by A 131         Games won by B 142
+Games finished: 273/1000
+Games won by A 132         Games won by B 142
+Games finished: 274/1000
+Games won by A 133         Games won by B 142
+Games finished: 275/1000
+Games won by A 133         Games won by B 143
+Games finished: 276/1000
+Games won by A 134         Games won by B 143
+Games finished: 277/1000
+Games won by A 135         Games won by B 143
+Games finished: 278/1000
+Games won by A 135         Games won by B 144
+Games finished: 279/1000
+Games won by A 136         Games won by B 144
+Games finished: 280/1000
+Games won by A 137         Games won by B 144
+Games finished: 281/1000
+Games won by A 138         Games won by B 144
+Games finished: 282/1000
+Games won by A 138         Games won by B 145
+Games finished: 283/1000
+Games won by A 139         Games won by B 145
+Games finished: 284/1000
+Games won by A 140         Games won by B 145
+Games finished: 285/1000
+Games won by A 141         Games won by B 145
+Games finished: 286/1000
+Games won by A 142         Games won by B 145
+Games finished: 287/1000
+Games won by A 142         Games won by B 146
+Games finished: 288/1000
+Games won by A 142         Games won by B 147
+Games finished: 289/1000
+Games won by A 143         Games won by B 147
+Games finished: 290/1000
+Games won by A 143         Games won by B 148
+Games finished: 291/1000
+Games won by A 143         Games won by B 149
+Games finished: 292/1000
+Games won by A 143         Games won by B 150
+Games finished: 293/1000
+Games won by A 144         Games won by B 150
+Games finished: 294/1000
+Games won by A 145         Games won by B 150
+Games finished: 295/1000
+Games won by A 146         Games won by B 150
+Games finished: 296/1000
+Games won by A 147         Games won by B 150
+Games finished: 297/1000
+Games won by A 148         Games won by B 150
+Games finished: 298/1000
+Games won by A 148         Games won by B 151
+Games finished: 299/1000
+Games won by A 149         Games won by B 151
+Games finished: 300/1000
+Games won by A 150         Games won by B 151
+Games finished: 301/1000
+Games won by A 150         Games won by B 152
+Games finished: 302/1000
+Games won by A 150         Games won by B 153
+Games finished: 303/1000
+Games won by A 150         Games won by B 154
+Games finished: 304/1000
+Games won by A 150         Games won by B 155
+Games finished: 305/1000
+Games won by A 151         Games won by B 155
+Games finished: 306/1000
+Games won by A 151         Games won by B 156
+Games finished: 307/1000
+Games won by A 151         Games won by B 157
+Games finished: 308/1000
+Games won by A 151         Games won by B 158
+Games finished: 309/1000
+Games won by A 152         Games won by B 158
+Games finished: 310/1000
+Games won by A 152         Games won by B 159
+Games finished: 311/1000
+Games won by A 152         Games won by B 160
+Games finished: 312/1000
+Games won by A 153         Games won by B 160
+Games finished: 313/1000
+Games won by A 153         Games won by B 161
+Games finished: 314/1000
+Games won by A 154         Games won by B 161
+Games finished: 315/1000
+Games won by A 155         Games won by B 161
+Games finished: 316/1000
+Games won by A 155         Games won by B 162
+Games finished: 317/1000
+Games won by A 156         Games won by B 162
+Games finished: 318/1000
+Games won by A 157         Games won by B 162
+Games finished: 319/1000
+Games won by A 157         Games won by B 163
+Games finished: 320/1000
+Games won by A 157         Games won by B 164
+Games finished: 321/1000
+Games won by A 158         Games won by B 164
+Games finished: 322/1000
+Games won by A 158         Games won by B 165
+Games finished: 323/1000
+Games won by A 158         Games won by B 166
+Games finished: 324/1000
+Games won by A 158         Games won by B 167
+Games finished: 325/1000
+Games won by A 158         Games won by B 168
+Games finished: 326/1000
+Games won by A 159         Games won by B 168
+Games finished: 327/1000
+Games won by A 159         Games won by B 169
+Games finished: 328/1000
+Games won by A 159         Games won by B 170
+Games finished: 329/1000
+Games won by A 159         Games won by B 171
+Games finished: 330/1000
+Games won by A 160         Games won by B 171
+Games finished: 331/1000
+Games won by A 161         Games won by B 171
+Games finished: 332/1000
+Games won by A 161         Games won by B 172
+Games finished: 333/1000
+Games won by A 161         Games won by B 173
+Games finished: 334/1000
+Games won by A 161         Games won by B 174
+Games finished: 335/1000
+Games won by A 162         Games won by B 174
+Games finished: 336/1000
+Games won by A 163         Games won by B 174
+Games finished: 337/1000
+Games won by A 164         Games won by B 174
+Games finished: 338/1000
+Games won by A 164         Games won by B 175
+Games finished: 339/1000
+Games won by A 164         Games won by B 176
+Games finished: 340/1000
+Games won by A 165         Games won by B 176
+Games finished: 341/1000
+Games won by A 165         Games won by B 177
+Games finished: 342/1000
+Games won by A 165         Games won by B 178
+Games finished: 343/1000
+Games won by A 165         Games won by B 179
+Games finished: 344/1000
+Games won by A 165         Games won by B 180
+Games finished: 345/1000
+Games won by A 166         Games won by B 180
+Games finished: 346/1000
+Games won by A 166         Games won by B 181
+Games finished: 347/1000
+Games won by A 166         Games won by B 182
+Games finished: 348/1000
+Games won by A 166         Games won by B 183
+Games finished: 349/1000
+Games won by A 166         Games won by B 184
+Games finished: 350/1000
+Games won by A 166         Games won by B 185
+Games finished: 351/1000
+Games won by A 167         Games won by B 185
+Games finished: 352/1000
+Games won by A 167         Games won by B 186
+Games finished: 353/1000
+Games won by A 167         Games won by B 187
+Games finished: 354/1000
+Games won by A 168         Games won by B 187
+Games finished: 355/1000
+Games won by A 168         Games won by B 188
+Games finished: 356/1000
+Games won by A 169         Games won by B 188
+Games finished: 357/1000
+Games won by A 170         Games won by B 188
+Games finished: 358/1000
+Games won by A 170         Games won by B 189
+Games finished: 359/1000
+Games won by A 171         Games won by B 189
+Games finished: 360/1000
+Games won by A 171         Games won by B 190
+Games finished: 361/1000
+Games won by A 172         Games won by B 190
+Games finished: 362/1000
+Games won by A 173         Games won by B 190
+Games finished: 363/1000
+Games won by A 174         Games won by B 190
+Games finished: 364/1000
+Games won by A 174         Games won by B 191
+Games finished: 365/1000
+Games won by A 174         Games won by B 192
+Games finished: 366/1000
+Games won by A 174         Games won by B 193
+Games finished: 367/1000
+Games won by A 175         Games won by B 193
+Games finished: 368/1000
+Games won by A 176         Games won by B 193
+Games finished: 369/1000
+Games won by A 176         Games won by B 194
+Games finished: 370/1000
+Games won by A 176         Games won by B 195
+Games finished: 371/1000
+Games won by A 177         Games won by B 195
+Games finished: 372/1000
+Games won by A 177         Games won by B 196
+Games finished: 373/1000
+Games won by A 178         Games won by B 196
+Games finished: 374/1000
+Games won by A 179         Games won by B 196
+Games finished: 375/1000
+Games won by A 179         Games won by B 197
+Games finished: 376/1000
+Games won by A 179         Games won by B 198
+Games finished: 377/1000
+Games won by A 179         Games won by B 199
+Games finished: 378/1000
+Games won by A 179         Games won by B 200
+Games finished: 379/1000
+Games won by A 179         Games won by B 201
+Games finished: 380/1000
+Games won by A 179         Games won by B 202
+Games finished: 381/1000
+Games won by A 179         Games won by B 203
+Games finished: 382/1000
+Games won by A 180         Games won by B 203
+Games finished: 383/1000
+Games won by A 180         Games won by B 204
+Games finished: 384/1000
+Games won by A 180         Games won by B 205
+Games finished: 385/1000
+Games won by A 180         Games won by B 206
+Games finished: 386/1000
+Games won by A 181         Games won by B 206
+Games finished: 387/1000
+Games won by A 182         Games won by B 206
+Games finished: 388/1000
+Games won by A 182         Games won by B 207
+Games finished: 389/1000
+Games won by A 182         Games won by B 208
+Games finished: 390/1000
+Games won by A 183         Games won by B 208
+Games finished: 391/1000
+Games won by A 184         Games won by B 208
+Games finished: 392/1000
+Games won by A 184         Games won by B 209
+Games finished: 393/1000
+Games won by A 184         Games won by B 210
+Games finished: 394/1000
+Games won by A 185         Games won by B 210
+Games finished: 395/1000
+Games won by A 186         Games won by B 210
+Games finished: 396/1000
+Games won by A 187         Games won by B 210
+Games finished: 397/1000
+Games won by A 188         Games won by B 210
+Games finished: 398/1000
+Games won by A 189         Games won by B 210
+Games finished: 399/1000
+Games won by A 190         Games won by B 210
+Games finished: 400/1000
+Games won by A 190         Games won by B 211
+Games finished: 401/1000
+Games won by A 190         Games won by B 212
+Games finished: 402/1000
+Games won by A 190         Games won by B 213
+Games finished: 403/1000
+Games won by A 191         Games won by B 213
+Games finished: 404/1000
+Games won by A 191         Games won by B 214
+Games finished: 405/1000
+Games won by A 191         Games won by B 215
+Games finished: 406/1000
+Games won by A 192         Games won by B 215
+Games finished: 407/1000
+Games won by A 193         Games won by B 215
+Games finished: 408/1000
+Games won by A 194         Games won by B 215
+Games finished: 409/1000
+Games won by A 195         Games won by B 215
+Games finished: 410/1000
+Games won by A 195         Games won by B 216
+Games finished: 411/1000
+Games won by A 195         Games won by B 217
+Games finished: 412/1000
+Games won by A 196         Games won by B 217
+Games finished: 413/1000
+Games won by A 197         Games won by B 217
+Games finished: 414/1000
+Games won by A 197         Games won by B 218
+Games finished: 415/1000
+Games won by A 198         Games won by B 218
+Games finished: 416/1000
+Games won by A 199         Games won by B 218
+Games finished: 417/1000
+Games won by A 199         Games won by B 219
+Games finished: 418/1000
+Games won by A 200         Games won by B 219
+Games finished: 419/1000
+Games won by A 201         Games won by B 219
+Games finished: 420/1000
+Games won by A 202         Games won by B 219
+Games finished: 421/1000
+Games won by A 203         Games won by B 219
+Games finished: 422/1000
+Games won by A 203         Games won by B 220
+Games finished: 423/1000
+Games won by A 204         Games won by B 220
+Games finished: 424/1000
+Games won by A 204         Games won by B 221
+Games finished: 425/1000
+Games won by A 205         Games won by B 221
+Games finished: 426/1000
+Games won by A 205         Games won by B 222
+Games finished: 427/1000
+Games won by A 205         Games won by B 223
+Games finished: 428/1000
+Games won by A 205         Games won by B 224
+Games finished: 429/1000
+Games won by A 205         Games won by B 225
+Games finished: 430/1000
+Games won by A 206         Games won by B 225
+Games finished: 431/1000
+Games won by A 207         Games won by B 225
+Games finished: 432/1000
+Games won by A 208         Games won by B 225
+Games finished: 433/1000
+Games won by A 208         Games won by B 226
+Games finished: 434/1000
+Games won by A 208         Games won by B 227
+Games finished: 435/1000
+Games won by A 209         Games won by B 227
+Games finished: 436/1000
+Games won by A 209         Games won by B 228
+Games finished: 437/1000
+Games won by A 209         Games won by B 229
+Games finished: 438/1000
+Games won by A 209         Games won by B 230
+Games finished: 439/1000
+Games won by A 210         Games won by B 230
+Games finished: 440/1000
+Games won by A 210         Games won by B 231
+Games finished: 441/1000
+Games won by A 210         Games won by B 232
+Games finished: 442/1000
+Games won by A 211         Games won by B 232
+Games finished: 443/1000
+Games won by A 211         Games won by B 233
+Games finished: 444/1000
+Games won by A 211         Games won by B 234
+Games finished: 445/1000
+Games won by A 212         Games won by B 234
+Games finished: 446/1000
+Games won by A 212         Games won by B 235
+Games finished: 447/1000
+Games won by A 213         Games won by B 235
+Games finished: 448/1000
+Games won by A 213         Games won by B 236
+Games finished: 449/1000
+Games won by A 214         Games won by B 236
+Games finished: 450/1000
+Games won by A 214         Games won by B 237
+Games finished: 451/1000
+Games won by A 215         Games won by B 237
+Games finished: 452/1000
+Games won by A 216         Games won by B 237
+Games finished: 453/1000
+Games won by A 217         Games won by B 237
+Games finished: 454/1000
+Games won by A 218         Games won by B 237
+Games finished: 455/1000
+Games won by A 219         Games won by B 237
+Games finished: 456/1000
+Games won by A 220         Games won by B 237
+Games finished: 457/1000
+Games won by A 220         Games won by B 238
+Games finished: 458/1000
+Games won by A 220         Games won by B 239
+Games finished: 459/1000
+Games won by A 221         Games won by B 239
+Games finished: 460/1000
+Games won by A 221         Games won by B 240
+Games finished: 461/1000
+Games won by A 221         Games won by B 241
+Games finished: 462/1000
+Games won by A 222         Games won by B 241
+Games finished: 463/1000
+Games won by A 222         Games won by B 242
+Games finished: 464/1000
+Games won by A 223         Games won by B 242
+Games finished: 465/1000
+Games won by A 224         Games won by B 242
+Games finished: 466/1000
+Games won by A 224         Games won by B 243
+Games finished: 467/1000
+Games won by A 225         Games won by B 243
+Games finished: 468/1000
+Games won by A 226         Games won by B 243
+Games finished: 469/1000
+Games won by A 226         Games won by B 244
+Games finished: 470/1000
+Games won by A 226         Games won by B 245
+Games finished: 471/1000
+Games won by A 227         Games won by B 245
+Games finished: 472/1000
+Games won by A 228         Games won by B 245
+Games finished: 473/1000
+Games won by A 228         Games won by B 246
+Games finished: 474/1000
+Games won by A 229         Games won by B 246
+Games finished: 475/1000
+Games won by A 229         Games won by B 247
+Games finished: 476/1000
+Games won by A 229         Games won by B 248
+Games finished: 477/1000
+Games won by A 230         Games won by B 248
+Games finished: 478/1000
+Games won by A 231         Games won by B 248
+Games finished: 479/1000
+Games won by A 231         Games won by B 249
+Games finished: 480/1000
+Games won by A 232         Games won by B 249
+Games finished: 481/1000
+Games won by A 232         Games won by B 250
+Games finished: 482/1000
+Games won by A 232         Games won by B 251
+Games finished: 483/1000
+Games won by A 232         Games won by B 252
+Games finished: 484/1000
+Games won by A 232         Games won by B 253
+Games finished: 485/1000
+Games won by A 232         Games won by B 254
+Games finished: 486/1000
+Games won by A 233         Games won by B 254
+Games finished: 487/1000
+Games won by A 233         Games won by B 255
+Games finished: 488/1000
+Games won by A 233         Games won by B 256
+Games finished: 489/1000
+Games won by A 233         Games won by B 257
+Games finished: 490/1000
+Games won by A 233         Games won by B 258
+Games finished: 491/1000
+Games won by A 234         Games won by B 258
+Games finished: 492/1000
+Games won by A 234         Games won by B 259
+Games finished: 493/1000
+Games won by A 234         Games won by B 260
+Games finished: 494/1000
+Games won by A 234         Games won by B 261
+Games finished: 495/1000
+Games won by A 235         Games won by B 261
+Games finished: 496/1000
+Games won by A 236         Games won by B 261
+Games finished: 497/1000
+Games won by A 237         Games won by B 261
+Games finished: 498/1000
+Games won by A 238         Games won by B 261
+Games finished: 499/1000
+Games won by A 238         Games won by B 262
+Games finished: 500/1000
+Games won by A 239         Games won by B 262
+Games finished: 501/1000
+Games won by A 239         Games won by B 263
+Games finished: 502/1000
+Games won by A 239         Games won by B 264
+Games finished: 503/1000
+Games won by A 240         Games won by B 264
+Games finished: 504/1000
+Games won by A 240         Games won by B 265
+Games finished: 505/1000
+Games won by A 241         Games won by B 265
+Games finished: 506/1000
+Games won by A 241         Games won by B 266
+Games finished: 507/1000
+Games won by A 241         Games won by B 267
+Games finished: 508/1000
+Games won by A 242         Games won by B 267
+Games finished: 509/1000
+Games won by A 242         Games won by B 268
+Games finished: 510/1000
+Games won by A 243         Games won by B 268
+Games finished: 511/1000
+Games won by A 243         Games won by B 269
+Games finished: 512/1000
+Games won by A 244         Games won by B 269
+Games finished: 513/1000
+Games won by A 245         Games won by B 269
+Games finished: 514/1000
+Games won by A 245         Games won by B 270
+Games finished: 515/1000
+Games won by A 245         Games won by B 271
+Games finished: 516/1000
+Games won by A 246         Games won by B 271
+Games finished: 517/1000
+Games won by A 247         Games won by B 271
+Games finished: 518/1000
+Games won by A 247         Games won by B 272
+Games finished: 519/1000
+Games won by A 248         Games won by B 272
+Games finished: 520/1000
+Games won by A 248         Games won by B 273
+Games finished: 521/1000
+Games won by A 249         Games won by B 273
+Games finished: 522/1000
+Games won by A 250         Games won by B 273
+Games finished: 523/1000
+Games won by A 250         Games won by B 274
+Games finished: 524/1000
+Games won by A 250         Games won by B 275
+Games finished: 525/1000
+Games won by A 250         Games won by B 276
+Games finished: 526/1000
+Games won by A 250         Games won by B 277
+Games finished: 527/1000
+Games won by A 250         Games won by B 278
+Games finished: 528/1000
+Games won by A 250         Games won by B 279
+Games finished: 529/1000
+Games won by A 251         Games won by B 279
+Games finished: 530/1000
+Games won by A 251         Games won by B 280
+Games finished: 531/1000
+Games won by A 252         Games won by B 280
+Games finished: 532/1000
+Games won by A 253         Games won by B 280
+Games finished: 533/1000
+Games won by A 253         Games won by B 281
+Games finished: 534/1000
+Games won by A 253         Games won by B 282
+Games finished: 535/1000
+Games won by A 253         Games won by B 283
+Games finished: 536/1000
+Games won by A 253         Games won by B 284
+Games finished: 537/1000
+Games won by A 253         Games won by B 285
+Games finished: 538/1000
+Games won by A 254         Games won by B 285
+Games finished: 539/1000
+Games won by A 254         Games won by B 286
+Games finished: 540/1000
+Games won by A 255         Games won by B 286
+Games finished: 541/1000
+Games won by A 256         Games won by B 286
+Games finished: 542/1000
+Games won by A 257         Games won by B 286
+Games finished: 543/1000
+Games won by A 257         Games won by B 287
+Games finished: 544/1000
+Games won by A 258         Games won by B 287
+Games finished: 545/1000
+Games won by A 259         Games won by B 287
+Games finished: 546/1000
+Games won by A 260         Games won by B 287
+Games finished: 547/1000
+Games won by A 261         Games won by B 287
+Games finished: 548/1000
+Games won by A 261         Games won by B 288
+Games finished: 549/1000
+Games won by A 261         Games won by B 289
+Games finished: 550/1000
+Games won by A 262         Games won by B 289
+Games finished: 551/1000
+Games won by A 262         Games won by B 290
+Games finished: 552/1000
+Games won by A 263         Games won by B 290
+Games finished: 553/1000
+Games won by A 264         Games won by B 290
+Games finished: 554/1000
+Games won by A 265         Games won by B 290
+Games finished: 555/1000
+Games won by A 266         Games won by B 290
+Games finished: 556/1000
+Games won by A 266         Games won by B 291
+Games finished: 557/1000
+Games won by A 266         Games won by B 292
+Games finished: 558/1000
+Games won by A 266         Games won by B 293
+Games finished: 559/1000
+Games won by A 267         Games won by B 293
+Games finished: 560/1000
+Games won by A 268         Games won by B 293
+Games finished: 561/1000
+Games won by A 268         Games won by B 294
+Games finished: 562/1000
+Games won by A 269         Games won by B 294
+Games finished: 563/1000
+Games won by A 269         Games won by B 295
+Games finished: 564/1000
+Games won by A 269         Games won by B 296
+Games finished: 565/1000
+Games won by A 269         Games won by B 297
+Games finished: 566/1000
+Games won by A 270         Games won by B 297
+Games finished: 567/1000
+Games won by A 270         Games won by B 298
+Games finished: 568/1000
+Games won by A 271         Games won by B 298
+Games finished: 569/1000
+Games won by A 271         Games won by B 299
+Games finished: 570/1000
+Games won by A 272         Games won by B 299
+Games finished: 571/1000
+Games won by A 272         Games won by B 300
+Games finished: 572/1000
+Games won by A 272         Games won by B 301
+Games finished: 573/1000
+Games won by A 273         Games won by B 301
+Games finished: 574/1000
+Games won by A 273         Games won by B 302
+Games finished: 575/1000
+Games won by A 273         Games won by B 303
+Games finished: 576/1000
+Games won by A 273         Games won by B 304
+Games finished: 577/1000
+Games won by A 274         Games won by B 304
+Games finished: 578/1000
+Games won by A 275         Games won by B 304
+Games finished: 579/1000
+Games won by A 276         Games won by B 304
+Games finished: 580/1000
+Games won by A 277         Games won by B 304
+Games finished: 581/1000
+Games won by A 278         Games won by B 304
+Games finished: 582/1000
+Games won by A 279         Games won by B 304
+Games finished: 583/1000
+Games won by A 280         Games won by B 304
+Games finished: 584/1000
+Games won by A 280         Games won by B 305
+Games finished: 585/1000
+Games won by A 281         Games won by B 305
+Games finished: 586/1000
+Games won by A 281         Games won by B 306
+Games finished: 587/1000
+Games won by A 282         Games won by B 306
+Games finished: 588/1000
+Games won by A 283         Games won by B 306
+Games finished: 589/1000
+Games won by A 283         Games won by B 307
+Games finished: 590/1000
+Games won by A 284         Games won by B 307
+Games finished: 591/1000
+Games won by A 284         Games won by B 308
+Games finished: 592/1000
+Games won by A 284         Games won by B 309
+Games finished: 593/1000
+Games won by A 285         Games won by B 309
+Games finished: 594/1000
+Games won by A 285         Games won by B 310
+Games finished: 595/1000
+Games won by A 286         Games won by B 310
+Games finished: 596/1000
+Games won by A 286         Games won by B 311
+Games finished: 597/1000
+Games won by A 286         Games won by B 312
+Games finished: 598/1000
+Games won by A 286         Games won by B 313
+Games finished: 599/1000
+Games won by A 287         Games won by B 313
+Games finished: 600/1000
+Games won by A 288         Games won by B 313
+Games finished: 601/1000
+Games won by A 288         Games won by B 314
+Games finished: 602/1000
+Games won by A 289         Games won by B 314
+Games finished: 603/1000
+Games won by A 290         Games won by B 314
+Games finished: 604/1000
+Games won by A 291         Games won by B 314
+Games finished: 605/1000
+Games won by A 291         Games won by B 315
+Games finished: 606/1000
+Games won by A 292         Games won by B 315
+Games finished: 607/1000
+Games won by A 292         Games won by B 316
+Games finished: 608/1000
+Games won by A 292         Games won by B 317
+Games finished: 609/1000
+Games won by A 292         Games won by B 318
+Games finished: 610/1000
+Games won by A 293         Games won by B 318
+Games finished: 611/1000
+Games won by A 293         Games won by B 319
+Games finished: 612/1000
+Games won by A 294         Games won by B 319
+Games finished: 613/1000
+Games won by A 295         Games won by B 319
+Games finished: 614/1000
+Games won by A 295         Games won by B 320
+Games finished: 615/1000
+Games won by A 295         Games won by B 321
+Games finished: 616/1000
+Games won by A 296         Games won by B 321
+Games finished: 617/1000
+Games won by A 296         Games won by B 322
+Games finished: 618/1000
+Games won by A 297         Games won by B 322
+Games finished: 619/1000
+Games won by A 298         Games won by B 322
+Games finished: 620/1000
+Games won by A 299         Games won by B 322
+Games finished: 621/1000
+Games won by A 300         Games won by B 322
+Games finished: 622/1000
+Games won by A 301         Games won by B 322
+Games finished: 623/1000
+Games won by A 301         Games won by B 323
+Games finished: 624/1000
+Games won by A 301         Games won by B 324
+Games finished: 625/1000
+Games won by A 302         Games won by B 324
+Games finished: 626/1000
+Games won by A 303         Games won by B 324
+Games finished: 627/1000
+Games won by A 303         Games won by B 325
+Games finished: 628/1000
+Games won by A 303         Games won by B 326
+Games finished: 629/1000
+Games won by A 303         Games won by B 327
+Games finished: 630/1000
+Games won by A 304         Games won by B 327
+Games finished: 631/1000
+Games won by A 305         Games won by B 327
+Games finished: 632/1000
+Games won by A 305         Games won by B 328
+Games finished: 633/1000
+Games won by A 306         Games won by B 328
+Games finished: 634/1000
+Games won by A 306         Games won by B 329
+Games finished: 635/1000
+Games won by A 306         Games won by B 330
+Games finished: 636/1000
+Games won by A 306         Games won by B 331
+Games finished: 637/1000
+Games won by A 306         Games won by B 332
+Games finished: 638/1000
+Games won by A 306         Games won by B 333
+Games finished: 639/1000
+Games won by A 307         Games won by B 333
+Games finished: 640/1000
+Games won by A 307         Games won by B 334
+Games finished: 641/1000
+Games won by A 307         Games won by B 335
+Games finished: 642/1000
+Games won by A 307         Games won by B 336
+Games finished: 643/1000
+Games won by A 307         Games won by B 337
+Games finished: 644/1000
+Games won by A 308         Games won by B 337
+Games finished: 645/1000
+Games won by A 308         Games won by B 338
+Games finished: 646/1000
+Games won by A 308         Games won by B 339
+Games finished: 647/1000
+Games won by A 309         Games won by B 339
+Games finished: 648/1000
+Games won by A 310         Games won by B 339
+Games finished: 649/1000
+Games won by A 311         Games won by B 339
+Games finished: 650/1000
+Games won by A 312         Games won by B 339
+Games finished: 651/1000
+Games won by A 313         Games won by B 339
+Games finished: 652/1000
+Games won by A 314         Games won by B 339
+Games finished: 653/1000
+Games won by A 315         Games won by B 339
+Games finished: 654/1000
+Games won by A 315         Games won by B 340
+Games finished: 655/1000
+Games won by A 315         Games won by B 341
+Games finished: 656/1000
+Games won by A 315         Games won by B 342
+Games finished: 657/1000
+Games won by A 316         Games won by B 342
+Games finished: 658/1000
+Games won by A 317         Games won by B 342
+Games finished: 659/1000
+Games won by A 317         Games won by B 343
+Games finished: 660/1000
+Games won by A 318         Games won by B 343
+Games finished: 661/1000
+Games won by A 318         Games won by B 344
+Games finished: 662/1000
+Games won by A 318         Games won by B 345
+Games finished: 663/1000
+Games won by A 318         Games won by B 346
+Games finished: 664/1000
+Games won by A 319         Games won by B 346
+Games finished: 665/1000
+Games won by A 319         Games won by B 347
+Games finished: 666/1000
+Games won by A 319         Games won by B 348
+Games finished: 667/1000
+Games won by A 320         Games won by B 348
+Games finished: 668/1000
+Games won by A 321         Games won by B 348
+Games finished: 669/1000
+Games won by A 321         Games won by B 349
+Games finished: 670/1000
+Games won by A 321         Games won by B 350
+Games finished: 671/1000
+Games won by A 321         Games won by B 351
+Games finished: 672/1000
+Games won by A 322         Games won by B 351
+Games finished: 673/1000
+Games won by A 322         Games won by B 352
+Games finished: 674/1000
+Games won by A 322         Games won by B 353
+Games finished: 675/1000
+Games won by A 323         Games won by B 353
+Games finished: 676/1000
+Games won by A 323         Games won by B 354
+Games finished: 677/1000
+Games won by A 324         Games won by B 354
+Games finished: 678/1000
+Games won by A 324         Games won by B 355
+Games finished: 679/1000
+Games won by A 324         Games won by B 356
+Games finished: 680/1000
+Games won by A 324         Games won by B 357
+Games finished: 681/1000
+Games won by A 324         Games won by B 358
+Games finished: 682/1000
+Games won by A 324         Games won by B 359
+Games finished: 683/1000
+Games won by A 325         Games won by B 359
+Games finished: 684/1000
+Games won by A 326         Games won by B 359
+Games finished: 685/1000
+Games won by A 326         Games won by B 360
+Games finished: 686/1000
+Games won by A 327         Games won by B 360
+Games finished: 687/1000
+Games won by A 328         Games won by B 360
+Games finished: 688/1000
+Games won by A 329         Games won by B 360
+Games finished: 689/1000
+Games won by A 330         Games won by B 360
+Games finished: 690/1000
+Games won by A 331         Games won by B 360
+Games finished: 691/1000
+Games won by A 332         Games won by B 360
+Games finished: 692/1000
+Games won by A 333         Games won by B 360
+Games finished: 693/1000
+Games won by A 334         Games won by B 360
+Games finished: 694/1000
+Games won by A 335         Games won by B 360
+Games finished: 695/1000
+Games won by A 336         Games won by B 360
+Games finished: 696/1000
+Games won by A 337         Games won by B 360
+Games finished: 697/1000
+Games won by A 337         Games won by B 361
+Games finished: 698/1000
+Games won by A 338         Games won by B 361
+Games finished: 699/1000
+Games won by A 338         Games won by B 362
+Games finished: 700/1000
+Games won by A 338         Games won by B 363
+Games finished: 701/1000
+Games won by A 338         Games won by B 364
+Games finished: 702/1000
+Games won by A 339         Games won by B 364
+Games finished: 703/1000
+Games won by A 339         Games won by B 365
+Games finished: 704/1000
+Games won by A 340         Games won by B 365
+Games finished: 705/1000
+Games won by A 341         Games won by B 365
+Games finished: 706/1000
+Games won by A 341         Games won by B 366
+Games finished: 707/1000
+Games won by A 341         Games won by B 367
+Games finished: 708/1000
+Games won by A 341         Games won by B 368
+Games finished: 709/1000
+Games won by A 341         Games won by B 369
+Games finished: 710/1000
+Games won by A 341         Games won by B 370
+Games finished: 711/1000
+Games won by A 341         Games won by B 371
+Games finished: 712/1000
+Games won by A 341         Games won by B 372
+Games finished: 713/1000
+Games won by A 342         Games won by B 372
+Games finished: 714/1000
+Games won by A 343         Games won by B 372
+Games finished: 715/1000
+Games won by A 343         Games won by B 373
+Games finished: 716/1000
+Games won by A 343         Games won by B 374
+Games finished: 717/1000
+Games won by A 344         Games won by B 374
+Games finished: 718/1000
+Games won by A 345         Games won by B 374
+Games finished: 719/1000
+Games won by A 345         Games won by B 375
+Games finished: 720/1000
+Games won by A 346         Games won by B 375
+Games finished: 721/1000
+Games won by A 347         Games won by B 375
+Games finished: 722/1000
+Games won by A 348         Games won by B 375
+Games finished: 723/1000
+Games won by A 348         Games won by B 376
+Games finished: 724/1000
+Games won by A 349         Games won by B 376
+Games finished: 725/1000
+Games won by A 349         Games won by B 377
+Games finished: 726/1000
+Games won by A 350         Games won by B 377
+Games finished: 727/1000
+Games won by A 351         Games won by B 377
+Games finished: 728/1000
+Games won by A 351         Games won by B 378
+Games finished: 729/1000
+Games won by A 352         Games won by B 378
+Games finished: 730/1000
+Games won by A 352         Games won by B 379
+Games finished: 731/1000
+Games won by A 353         Games won by B 379
+Games finished: 732/1000
+Games won by A 354         Games won by B 379
+Games finished: 733/1000
+Games won by A 355         Games won by B 379
+Games finished: 734/1000
+Games won by A 356         Games won by B 379
+Games finished: 735/1000
+Games won by A 356         Games won by B 380
+Games finished: 736/1000
+Games won by A 357         Games won by B 380
+Games finished: 737/1000
+Games won by A 358         Games won by B 380
+Games finished: 738/1000
+Games won by A 359         Games won by B 380
+Games finished: 739/1000
+Games won by A 359         Games won by B 381
+Games finished: 740/1000
+Games won by A 360         Games won by B 381
+Games finished: 741/1000
+Games won by A 361         Games won by B 381
+Games finished: 742/1000
+Games won by A 362         Games won by B 381
+Games finished: 743/1000
+Games won by A 363         Games won by B 381
+Games finished: 744/1000
+Games won by A 364         Games won by B 381
+Games finished: 745/1000
+Games won by A 364         Games won by B 382
+Games finished: 746/1000
+Games won by A 364         Games won by B 383
+Games finished: 747/1000
+Games won by A 365         Games won by B 383
+Games finished: 748/1000
+Games won by A 366         Games won by B 383
+Games finished: 749/1000
+Games won by A 367         Games won by B 383
+Games finished: 750/1000
+Games won by A 368         Games won by B 383
+Games finished: 751/1000
+Games won by A 369         Games won by B 383
+Games finished: 752/1000
+Games won by A 370         Games won by B 383
+Games finished: 753/1000
+Games won by A 370         Games won by B 384
+Games finished: 754/1000
+Games won by A 370         Games won by B 385
+Games finished: 755/1000
+Games won by A 371         Games won by B 385
+Games finished: 756/1000
+Games won by A 371         Games won by B 386
+Games finished: 757/1000
+Games won by A 371         Games won by B 387
+Games finished: 758/1000
+Games won by A 372         Games won by B 387
+Games finished: 759/1000
+Games won by A 373         Games won by B 387
+Games finished: 760/1000
+Games won by A 374         Games won by B 387
+Games finished: 761/1000
+Games won by A 375         Games won by B 387
+Games finished: 762/1000
+Games won by A 375         Games won by B 388
+Games finished: 763/1000
+Games won by A 376         Games won by B 388
+Games finished: 764/1000
+Games won by A 376         Games won by B 389
+Games finished: 765/1000
+Games won by A 376         Games won by B 390
+Games finished: 766/1000
+Games won by A 377         Games won by B 390
+Games finished: 767/1000
+Games won by A 378         Games won by B 390
+Games finished: 768/1000
+Games won by A 378         Games won by B 391
+Games finished: 769/1000
+Games won by A 379         Games won by B 391
+Games finished: 770/1000
+Games won by A 379         Games won by B 392
+Games finished: 771/1000
+Games won by A 380         Games won by B 392
+Games finished: 772/1000
+Games won by A 380         Games won by B 393
+Games finished: 773/1000
+Games won by A 380         Games won by B 394
+Games finished: 774/1000
+Games won by A 380         Games won by B 395
+Games finished: 775/1000
+Games won by A 380         Games won by B 396
+Games finished: 776/1000
+Games won by A 381         Games won by B 396
+Games finished: 777/1000
+Games won by A 382         Games won by B 396
+Games finished: 778/1000
+Games won by A 382         Games won by B 397
+Games finished: 779/1000
+Games won by A 382         Games won by B 398
+Games finished: 780/1000
+Games won by A 382         Games won by B 399
+Games finished: 781/1000
+Games won by A 383         Games won by B 399
+Games finished: 782/1000
+Games won by A 383         Games won by B 400
+Games finished: 783/1000
+Games won by A 383         Games won by B 401
+Games finished: 784/1000
+Games won by A 383         Games won by B 402
+Games finished: 785/1000
+Games won by A 384         Games won by B 402
+Games finished: 786/1000
+Games won by A 384         Games won by B 403
+Games finished: 787/1000
+Games won by A 384         Games won by B 404
+Games finished: 788/1000
+Games won by A 385         Games won by B 404
+Games finished: 789/1000
+Games won by A 386         Games won by B 404
+Games finished: 790/1000
+Games won by A 386         Games won by B 405
+Games finished: 791/1000
+Games won by A 387         Games won by B 405
+Games finished: 792/1000
+Games won by A 388         Games won by B 405
+Games finished: 793/1000
+Games won by A 388         Games won by B 406
+Games finished: 794/1000
+Games won by A 389         Games won by B 406
+Games finished: 795/1000
+Games won by A 389         Games won by B 407
+Games finished: 796/1000
+Games won by A 389         Games won by B 408
+Games finished: 797/1000
+Games won by A 390         Games won by B 408
+Games finished: 798/1000
+Games won by A 391         Games won by B 408
+Games finished: 799/1000
+Games won by A 391         Games won by B 409
+Games finished: 800/1000
+Games won by A 391         Games won by B 410
+Games finished: 801/1000
+Games won by A 392         Games won by B 410
+Games finished: 802/1000
+Games won by A 392         Games won by B 411
+Games finished: 803/1000
+Games won by A 392         Games won by B 412
+Games finished: 804/1000
+Games won by A 392         Games won by B 413
+Games finished: 805/1000
+Games won by A 392         Games won by B 414
+Games finished: 806/1000
+Games won by A 393         Games won by B 414
+Games finished: 807/1000
+Games won by A 394         Games won by B 414
+Games finished: 808/1000
+Games won by A 395         Games won by B 414
+Games finished: 809/1000
+Games won by A 395         Games won by B 415
+Games finished: 810/1000
+Games won by A 395         Games won by B 416
+Games finished: 811/1000
+Games won by A 395         Games won by B 417
+Games finished: 812/1000
+Games won by A 396         Games won by B 417
+Games finished: 813/1000
+Games won by A 397         Games won by B 417
+Games finished: 814/1000
+Games won by A 397         Games won by B 418
+Games finished: 815/1000
+Games won by A 398         Games won by B 418
+Games finished: 816/1000
+Games won by A 399         Games won by B 418
+Games finished: 817/1000
+Games won by A 399         Games won by B 419
+Games finished: 818/1000
+Games won by A 400         Games won by B 419
+Games finished: 819/1000
+Games won by A 400         Games won by B 420
+Games finished: 820/1000
+Games won by A 401         Games won by B 420
+Games finished: 821/1000
+Games won by A 401         Games won by B 421
+Games finished: 822/1000
+Games won by A 401         Games won by B 422
+Games finished: 823/1000
+Games won by A 402         Games won by B 422
+Games finished: 824/1000
+Games won by A 403         Games won by B 422
+Games finished: 825/1000
+Games won by A 403         Games won by B 423
+Games finished: 826/1000
+Games won by A 403         Games won by B 424
+Games finished: 827/1000
+Games won by A 403         Games won by B 425
+Games finished: 828/1000
+Games won by A 404         Games won by B 425
+Games finished: 829/1000
+Games won by A 404         Games won by B 426
+Games finished: 830/1000
+Games won by A 405         Games won by B 426
+Games finished: 831/1000
+Games won by A 405         Games won by B 427
+Games finished: 832/1000
+Games won by A 405         Games won by B 428
+Games finished: 833/1000
+Games won by A 405         Games won by B 429
+Games finished: 834/1000
+Games won by A 406         Games won by B 429
+Games finished: 835/1000
+Games won by A 407         Games won by B 429
+Games finished: 836/1000
+Games won by A 408         Games won by B 429
+Games finished: 837/1000
+Games won by A 409         Games won by B 429
+Games finished: 838/1000
+Games won by A 409         Games won by B 430
+Games finished: 839/1000
+Games won by A 409         Games won by B 431
+Games finished: 840/1000
+Games won by A 409         Games won by B 432
+Games finished: 841/1000
+Games won by A 410         Games won by B 432
+Games finished: 842/1000
+Games won by A 411         Games won by B 432
+Games finished: 843/1000
+Games won by A 412         Games won by B 432
+Games finished: 844/1000
+Games won by A 413         Games won by B 432
+Games finished: 845/1000
+Games won by A 413         Games won by B 433
+Games finished: 846/1000
+Games won by A 413         Games won by B 434
+Games finished: 847/1000
+Games won by A 414         Games won by B 434
+Games finished: 848/1000
+Games won by A 414         Games won by B 435
+Games finished: 849/1000
+Games won by A 415         Games won by B 435
+Games finished: 850/1000
+Games won by A 415         Games won by B 436
+Games finished: 851/1000
+Games won by A 415         Games won by B 437
+Games finished: 852/1000
+Games won by A 415         Games won by B 438
+Games finished: 853/1000
+Games won by A 415         Games won by B 439
+Games finished: 854/1000
+Games won by A 415         Games won by B 440
+Games finished: 855/1000
+Games won by A 416         Games won by B 440
+Games finished: 856/1000
+Games won by A 417         Games won by B 440
+Games finished: 857/1000
+Games won by A 417         Games won by B 441
+Games finished: 858/1000
+Games won by A 418         Games won by B 441
+Games finished: 859/1000
+Games won by A 419         Games won by B 441
+Games finished: 860/1000
+Games won by A 420         Games won by B 441
+Games finished: 861/1000
+Games won by A 420         Games won by B 442
+Games finished: 862/1000
+Games won by A 421         Games won by B 442
+Games finished: 863/1000
+Games won by A 421         Games won by B 443
+Games finished: 864/1000
+Games won by A 422         Games won by B 443
+Games finished: 865/1000
+Games won by A 422         Games won by B 444
+Games finished: 866/1000
+Games won by A 422         Games won by B 445
+Games finished: 867/1000
+Games won by A 423         Games won by B 445
+Games finished: 868/1000
+Games won by A 424         Games won by B 445
+Games finished: 869/1000
+Games won by A 424         Games won by B 446
+Games finished: 870/1000
+Games won by A 425         Games won by B 446
+Games finished: 871/1000
+Games won by A 425         Games won by B 447
+Games finished: 872/1000
+Games won by A 425         Games won by B 448
+Games finished: 873/1000
+Games won by A 425         Games won by B 449
+Games finished: 874/1000
+Games won by A 426         Games won by B 449
+Games finished: 875/1000
+Games won by A 426         Games won by B 450
+Games finished: 876/1000
+Games won by A 426         Games won by B 451
+Games finished: 877/1000
+Games won by A 426         Games won by B 452
+Games finished: 878/1000
+Games won by A 426         Games won by B 453
+Games finished: 879/1000
+Games won by A 427         Games won by B 453
+Games finished: 880/1000
+Games won by A 428         Games won by B 453
+Games finished: 881/1000
+Games won by A 428         Games won by B 454
+Games finished: 882/1000
+Games won by A 428         Games won by B 455
+Games finished: 883/1000
+Games won by A 429         Games won by B 455
+Games finished: 884/1000
+Games won by A 429         Games won by B 456
+Games finished: 885/1000
+Games won by A 430         Games won by B 456
+Games finished: 886/1000
+Games won by A 431         Games won by B 456
+Games finished: 887/1000
+Games won by A 432         Games won by B 456
+Games finished: 888/1000
+Games won by A 432         Games won by B 457
+Games finished: 889/1000
+Games won by A 432         Games won by B 458
+Games finished: 890/1000
+Games won by A 433         Games won by B 458
+Games finished: 891/1000
+Games won by A 434         Games won by B 458
+Games finished: 892/1000
+Games won by A 435         Games won by B 458
+Games finished: 893/1000
+Games won by A 436         Games won by B 458
+Games finished: 894/1000
+Games won by A 437         Games won by B 458
+Games finished: 895/1000
+Games won by A 437         Games won by B 459
+Games finished: 896/1000
+Games won by A 437         Games won by B 460
+Games finished: 897/1000
+Games won by A 438         Games won by B 460
+Games finished: 898/1000
+Games won by A 439         Games won by B 460
+Games finished: 899/1000
+Games won by A 439         Games won by B 461
+Games finished: 900/1000
+Games won by A 440         Games won by B 461
+Games finished: 901/1000
+Games won by A 440         Games won by B 462
+Games finished: 902/1000
+Games won by A 440         Games won by B 463
+Games finished: 903/1000
+Games won by A 440         Games won by B 464
+Games finished: 904/1000
+Games won by A 440         Games won by B 465
+Games finished: 905/1000
+Games won by A 440         Games won by B 466
+Games finished: 906/1000
+Games won by A 441         Games won by B 466
+Games finished: 907/1000
+Games won by A 441         Games won by B 467
+Games finished: 908/1000
+Games won by A 441         Games won by B 468
+Games finished: 909/1000
+Games won by A 442         Games won by B 468
+Games finished: 910/1000
+Games won by A 442         Games won by B 469
+Games finished: 911/1000
+Games won by A 442         Games won by B 470
+Games finished: 912/1000
+Games won by A 443         Games won by B 470
+Games finished: 913/1000
+Games won by A 444         Games won by B 470
+Games finished: 914/1000
+Games won by A 445         Games won by B 470
+Games finished: 915/1000
+Games won by A 446         Games won by B 470
+Games finished: 916/1000
+Games won by A 447         Games won by B 470
+Games finished: 917/1000
+Games won by A 447         Games won by B 471
+Games finished: 918/1000
+Games won by A 447         Games won by B 472
+Games finished: 919/1000
+Games won by A 447         Games won by B 473
+Games finished: 920/1000
+Games won by A 448         Games won by B 473
+Games finished: 921/1000
+Games won by A 448         Games won by B 474
+Games finished: 922/1000
+Games won by A 448         Games won by B 475
+Games finished: 923/1000
+Games won by A 448         Games won by B 476
+Games finished: 924/1000
+Games won by A 449         Games won by B 476
+Games finished: 925/1000
+Games won by A 449         Games won by B 477
+Games finished: 926/1000
+Games won by A 449         Games won by B 478
+Games finished: 927/1000
+Games won by A 450         Games won by B 478
+Games finished: 928/1000
+Games won by A 451         Games won by B 478
+Games finished: 929/1000
+Games won by A 452         Games won by B 478
+Games finished: 930/1000
+Games won by A 453         Games won by B 478
+Games finished: 931/1000
+Games won by A 454         Games won by B 478
+Games finished: 932/1000
+Games won by A 454         Games won by B 479
+Games finished: 933/1000
+Games won by A 455         Games won by B 479
+Games finished: 934/1000
+Games won by A 455         Games won by B 480
+Games finished: 935/1000
+Games won by A 456         Games won by B 480
+Games finished: 936/1000
+Games won by A 457         Games won by B 480
+Games finished: 937/1000
+Games won by A 457         Games won by B 481
+Games finished: 938/1000
+Games won by A 458         Games won by B 481
+Games finished: 939/1000
+Games won by A 458         Games won by B 482
+Games finished: 940/1000
+Games won by A 459         Games won by B 482
+Games finished: 941/1000
+Games won by A 460         Games won by B 482
+Games finished: 942/1000
+Games won by A 461         Games won by B 482
+Games finished: 943/1000
+Games won by A 462         Games won by B 482
+Games finished: 944/1000
+Games won by A 463         Games won by B 482
+Games finished: 945/1000
+Games won by A 464         Games won by B 482
+Games finished: 946/1000
+Games won by A 464         Games won by B 483
+Games finished: 947/1000
+Games won by A 465         Games won by B 483
+Games finished: 948/1000
+Games won by A 465         Games won by B 484
+Games finished: 949/1000
+Games won by A 466         Games won by B 484
+Games finished: 950/1000
+Games won by A 467         Games won by B 484
+Games finished: 951/1000
+Games won by A 467         Games won by B 485
+Games finished: 952/1000
+Games won by A 467         Games won by B 486
+Games finished: 953/1000
+Games won by A 468         Games won by B 486
+Games finished: 954/1000
+Games won by A 468         Games won by B 487
+Games finished: 955/1000
+Games won by A 469         Games won by B 487
+Games finished: 956/1000
+Games won by A 469         Games won by B 488
+Games finished: 957/1000
+Games won by A 469         Games won by B 489
+Games finished: 958/1000
+Games won by A 470         Games won by B 489
+Games finished: 959/1000
+Games won by A 470         Games won by B 490
+Games finished: 960/1000
+Games won by A 470         Games won by B 491
+Games finished: 961/1000
+Games won by A 471         Games won by B 491
+Games finished: 962/1000
+Games won by A 472         Games won by B 491
+Games finished: 963/1000
+Games won by A 473         Games won by B 491
+Games finished: 964/1000
+Games won by A 474         Games won by B 491
+Games finished: 965/1000
+Games won by A 474         Games won by B 492
+Games finished: 966/1000
+Games won by A 474         Games won by B 493
+Games finished: 967/1000
+Games won by A 475         Games won by B 493
+Games finished: 968/1000
+Games won by A 475         Games won by B 494
+Games finished: 969/1000
+Games won by A 476         Games won by B 494
+Games finished: 970/1000
+Games won by A 476         Games won by B 495
+Games finished: 971/1000
+Games won by A 476         Games won by B 496
+Games finished: 972/1000
+Games won by A 477         Games won by B 496
+Games finished: 973/1000
+Games won by A 477         Games won by B 497
+Games finished: 974/1000
+Games won by A 477         Games won by B 498
+Games finished: 975/1000
+Games won by A 477         Games won by B 499
+Games finished: 976/1000
+Games won by A 477         Games won by B 500
+Games finished: 977/1000
+Games won by A 478         Games won by B 500
+Games finished: 978/1000
+Games won by A 479         Games won by B 500
+Games finished: 979/1000
+Games won by A 479         Games won by B 501
+Games finished: 980/1000
+Games won by A 480         Games won by B 501
+Games finished: 981/1000
+Games won by A 480         Games won by B 502
+Games finished: 982/1000
+Games won by A 481         Games won by B 502
+Games finished: 983/1000
+Games won by A 481         Games won by B 503
+Games finished: 984/1000
+Games won by A 482         Games won by B 503
+Games finished: 985/1000
+Games won by A 482         Games won by B 504
+Games finished: 986/1000
+Games won by A 482         Games won by B 505
+Games finished: 987/1000
+Games won by A 483         Games won by B 505
+Games finished: 988/1000
+Games won by A 484         Games won by B 505
+Games finished: 989/1000
+Games won by A 485         Games won by B 505
+Games finished: 990/1000
+Games won by A 486         Games won by B 505
+Games finished: 991/1000
+Games won by A 487         Games won by B 505
+Games finished: 992/1000
+Games won by A 487         Games won by B 506
+Games finished: 993/1000
+Games won by A 487         Games won by B 507
+Games finished: 994/1000
+Games won by A 487         Games won by B 508
+Games finished: 995/1000
+Games won by A 488         Games won by B 508
+Games finished: 996/1000
+Games won by A 489         Games won by B 508
+Games finished: 997/1000
+Games won by A 489         Games won by B 509
+Games finished: 998/1000
+Games won by A 489         Games won by B 510
+Games finished: 999/1000
+Games won by A 490         Games won by B 510
