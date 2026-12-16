@@ -1,0 +1,1 @@
+Update the states list to make it 0 where the choices aren't even possible, and not only rely on conditionals to make choices, depending on how many there are. 

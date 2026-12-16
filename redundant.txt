@@ -1,0 +1,12 @@
+try:
+            choose1prob.append(relu(statesA[k][0])/(relu(statesA[k][0])+(relu(statesA[k][1]))+(relu(statesA[k][2]))))
+        except ZeroDivisionError:
+            choose1prob.append(1/3)
+        try:
+            choose2prob.append(relu(statesA[k][1])/(relu(statesA[k][0])+(relu(statesA[k][1]))+(relu(statesA[k][2]))))
+        except ZeroDivisionError:
+            choose2prob.append(1/3)
+        try:
+            choose3prob.append(relu(statesA[k][2])/(relu(statesA[k][0])+(relu(statesA[k][1]))+(relu(statesA[k][2]))))
+        except ZeroDivisionError:
+            choose3prob.append(1/3)
